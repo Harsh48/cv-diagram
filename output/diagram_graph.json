@@ -1,0 +1,539 @@
+{
+  "metadata": {
+    "source_image": "diagram.png",
+    "dimensions": {
+      "width": 1024,
+      "height": 328
+    },
+    "counts": {
+      "text_tokens": 32,
+      "regions": 9,
+      "connections": 10,
+      "graph_nodes": 9,
+      "graph_edges": 8
+    }
+  },
+  "nodes": [
+    {
+      "id": "green_3",
+      "label": "Elasticsearch Serverless --- -<-- -",
+      "type": "group",
+      "color": "green",
+      "bbox": [
+        723,
+        98,
+        301,
+        210
+      ],
+      "parent_id": null
+    },
+    {
+      "id": "blue_0",
+      "label": "- Client \u201cVEN Database",
+      "type": "group",
+      "color": "blue",
+      "bbox": [
+        42,
+        199,
+        395,
+        129
+      ],
+      "parent_id": null
+    },
+    {
+      "id": "blue_1",
+      "label": "Front-End",
+      "type": "group",
+      "color": "blue",
+      "bbox": [
+        0,
+        33,
+        123,
+        256
+      ],
+      "parent_id": null
+    },
+    {
+      "id": "green_4",
+      "label": "Green region",
+      "type": "group",
+      "color": "green",
+      "bbox": [
+        478,
+        101,
+        214,
+        140
+      ],
+      "parent_id": null
+    },
+    {
+      "id": "green_5",
+      "label": "0B",
+      "type": "group",
+      "color": "green",
+      "bbox": [
+        478,
+        241,
+        200,
+        69
+      ],
+      "parent_id": null
+    },
+    {
+      "id": "blue_2",
+      "label": "AWS",
+      "type": "group",
+      "color": "blue",
+      "bbox": [
+        277,
+        33,
+        161,
+        78
+      ],
+      "parent_id": null
+    },
+    {
+      "id": "white_8",
+      "label": "Elastic Connector for MS SQL",
+      "type": "component",
+      "color": "white",
+      "bbox": [
+        490,
+        161,
+        117,
+        78
+      ],
+      "parent_id": "green_4"
+    },
+    {
+      "id": "white_6",
+      "label": "White region",
+      "type": "component",
+      "color": "white",
+      "bbox": [
+        752,
+        163,
+        89,
+        76
+      ],
+      "parent_id": "green_3"
+    },
+    {
+      "id": "white_7",
+      "label": "White region",
+      "type": "component",
+      "color": "white",
+      "bbox": [
+        908,
+        162,
+        89,
+        76
+      ],
+      "parent_id": "green_3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "green_3",
+      "target": "white_6",
+      "relationship": "contains",
+      "label": ""
+    },
+    {
+      "source": "green_3",
+      "target": "white_7",
+      "relationship": "connects",
+      "label": ""
+    },
+    {
+      "source": "blue_1",
+      "target": "blue_2",
+      "relationship": "connects",
+      "label": "Plant"
+    },
+    {
+      "source": "blue_1",
+      "target": "blue_0",
+      "relationship": "connects",
+      "label": ""
+    },
+    {
+      "source": "green_4",
+      "target": "white_8",
+      "relationship": "contains",
+      "label": ""
+    },
+    {
+      "source": "blue_2",
+      "target": "white_7",
+      "relationship": "connects",
+      "label": "hardware"
+    },
+    {
+      "source": "white_8",
+      "target": "green_4",
+      "relationship": "connects",
+      "label": "Connector"
+    },
+    {
+      "source": "white_6",
+      "target": "green_3",
+      "relationship": "connects",
+      "label": ""
+    }
+  ],
+  "text_elements": [
+    {
+      "text": "Server",
+      "bbox": [
+        184,
+        28,
+        32,
+        9
+      ],
+      "confidence": 0.96,
+      "region_id": null
+    },
+    {
+      "text": "Website",
+      "bbox": [
+        218,
+        28,
+        39,
+        9
+      ],
+      "confidence": 0.91,
+      "region_id": null
+    },
+    {
+      "text": "=>",
+      "bbox": [
+        782,
+        89,
+        23,
+        8
+      ],
+      "confidence": 0.7,
+      "region_id": null
+    },
+    {
+      "text": "On-prem",
+      "bbox": [
+        539,
+        92,
+        43,
+        11
+      ],
+      "confidence": 0.91,
+      "region_id": null
+    },
+    {
+      "text": "hardware",
+      "bbox": [
+        585,
+        92,
+        45,
+        9
+      ],
+      "confidence": 0.79,
+      "region_id": null
+    },
+    {
+      "text": "Elasticsearch",
+      "bbox": [
+        823,
+        94,
+        74,
+        10
+      ],
+      "confidence": 0.92,
+      "region_id": "green_3"
+    },
+    {
+      "text": "Serverless",
+      "bbox": [
+        901,
+        94,
+        60,
+        10
+      ],
+      "confidence": 0.86,
+      "region_id": "green_3"
+    },
+    {
+      "text": "@)",
+      "bbox": [
+        130,
+        74,
+        43,
+        45
+      ],
+      "confidence": 0.64,
+      "region_id": null
+    },
+    {
+      "text": "Plant",
+      "bbox": [
+        186,
+        91,
+        47,
+        11
+      ],
+      "confidence": 0.95,
+      "region_id": null
+    },
+    {
+      "text": "An",
+      "bbox": [
+        222,
+        84,
+        10,
+        25
+      ],
+      "confidence": 0.96,
+      "region_id": null
+    },
+    {
+      "text": "App",
+      "bbox": [
+        237,
+        91,
+        22,
+        13
+      ],
+      "confidence": 0.85,
+      "region_id": null
+    },
+    {
+      "text": "-",
+      "bbox": [
+        265,
+        97,
+        2,
+        2
+      ],
+      "confidence": 0.85,
+      "region_id": null
+    },
+    {
+      "text": "AWS",
+      "bbox": [
+        271,
+        91,
+        29,
+        10
+      ],
+      "confidence": 0.96,
+      "region_id": "blue_2"
+    },
+    {
+      "text": "Front-End",
+      "bbox": [
+        57,
+        141,
+        71,
+        13
+      ],
+      "confidence": 0.96,
+      "region_id": "blue_1"
+    },
+    {
+      "text": "Back-End",
+      "bbox": [
+        208,
+        140,
+        70,
+        13
+      ],
+      "confidence": 0.91,
+      "region_id": null
+    },
+    {
+      "text": "---",
+      "bbox": [
+        860,
+        179,
+        36,
+        3
+      ],
+      "confidence": 0.67,
+      "region_id": "green_3"
+    },
+    {
+      "text": "Elastic",
+      "bbox": [
+        201,
+        190,
+        31,
+        9
+      ],
+      "confidence": 0.96,
+      "region_id": null
+    },
+    {
+      "text": "Language",
+      "bbox": [
+        236,
+        190,
+        48,
+        11
+      ],
+      "confidence": 0.96,
+      "region_id": null
+    },
+    {
+      "text": "ect",
+      "bbox": [
+        440,
+        199,
+        35,
+        6
+      ],
+      "confidence": 0.4,
+      "region_id": null
+    },
+    {
+      "text": "Elastic",
+      "bbox": [
+        498,
+        195,
+        31,
+        9
+      ],
+      "confidence": 0.9,
+      "region_id": "white_8"
+    },
+    {
+      "text": "Connector",
+      "bbox": [
+        532,
+        195,
+        50,
+        9
+      ],
+      "confidence": 0.94,
+      "region_id": "white_8"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        586,
+        195,
+        13,
+        9
+      ],
+      "confidence": 0.96,
+      "region_id": "white_8"
+    },
+    {
+      "text": "--|-",
+      "bbox": [
+        698,
+        199,
+        37,
+        2
+      ],
+      "confidence": 0.64,
+      "region_id": null
+    },
+    {
+      "text": "-",
+      "bbox": [
+        161,
+        169,
+        10,
+        61
+      ],
+      "confidence": 0.59,
+      "region_id": "blue_0"
+    },
+    {
+      "text": "Client",
+      "bbox": [
+        229,
+        203,
+        28,
+        9
+      ],
+      "confidence": 0.69,
+      "region_id": "blue_0"
+    },
+    {
+      "text": "MS",
+      "bbox": [
+        527,
+        209,
+        16,
+        9
+      ],
+      "confidence": 0.95,
+      "region_id": "white_8"
+    },
+    {
+      "text": "SQL",
+      "bbox": [
+        547,
+        209,
+        22,
+        9
+      ],
+      "confidence": 0.9,
+      "region_id": "white_8"
+    },
+    {
+      "text": "\u201cVEN",
+      "bbox": [
+        424,
+        212,
+        24,
+        15
+      ],
+      "confidence": 0.85,
+      "region_id": "blue_0"
+    },
+    {
+      "text": "-<--",
+      "bbox": [
+        852,
+        218,
+        37,
+        2
+      ],
+      "confidence": 0.4,
+      "region_id": "green_3"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        895,
+        218,
+        8,
+        2
+      ],
+      "confidence": 0.77,
+      "region_id": "green_3"
+    },
+    {
+      "text": "Database",
+      "bbox": [
+        342,
+        253,
+        61,
+        11
+      ],
+      "confidence": 0.96,
+      "region_id": "blue_0"
+    },
+    {
+      "text": "0B",
+      "bbox": [
+        643,
+        288,
+        15,
+        8
+      ],
+      "confidence": 0.34,
+      "region_id": "green_5"
+    }
+  ]
+}
